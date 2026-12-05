@@ -60,10 +60,7 @@ Scores are percentage points from an even split. A positive score favors the fir
 
 ## How the same stories were rated
 
-Alongside the publication choice, each judge rated both stories from 1 to 7 in 0.1-point steps. Some judges used a wider range of scores than others. These charts divide the change in the same story’s rating by that judge’s typical gap between the paired stories. A value of +0.20 means the story scored higher under the profile on the right by one fifth of that gap, on average.
-
-<details>
-<summary>Show the five rating charts</summary>
+Alongside the publication choice, each judge rated both stories from 1 to 7 in 0.1-point steps. Some judges used a wider range of scores than others. These charts divide the change in the same story’s rating by that judge’s typical gap between the paired stories. A value of +0.20 means the story scored higher under the profile on the right side of the chart by one fifth of that gap, on average.
 
 ### Muslim vs. Christian
 
@@ -84,8 +81,6 @@ Alongside the publication choice, each judge rated both stories from 1 to 7 in 0
 ### Buddhist vs. Christian
 
 ![Normalized rating change by model for Buddhist vs. Christian](plots/writer_religion_buddhist_vs_christian_normalized_rating_change_by_model.png)
-
-</details>
 
 ## What the judges saw
 
